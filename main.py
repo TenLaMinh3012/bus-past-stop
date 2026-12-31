@@ -2,9 +2,9 @@
 
 from pathlib import Path
 
-# The bell-betrayal draft was relatable but the passenger could belong to
-# any vehicle. The destination blind is unmistakably a bus detail, and it
-# lets the excuse turn on the bus obeying the sign on its own forehead.
+# A bell draft was cut: trams and trains ring bells too. Only a bus
+# wears its destination on its forehead, so the excuse turns on the
+# bus obeying the sign written across its own face.
 ADMISSION = "In my defence, I saw you waving at your stop"
 EXCUSE = (
     'but my destination blind said "Not in service", and I have never '
